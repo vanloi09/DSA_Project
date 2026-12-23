@@ -42,7 +42,7 @@ DSA-Live-Sales-Analytics/
 ├── scripts/                   run-x2 … run-x6, run-x4-sweep, make-figures, make-workloads,
 │                              selector-demo, lib
 ├── results/                   x2 … x6 CSV + .meta.json; figures/ (SVG, manifest.json, captions.md)
-└── report/                    technical report (.docx), slides (.pptx) and challenges.md
+└── report/                    technical report (.pdf), slides (.pptx) and challenges.md
 ```
 
 The browser loads `index.html`, which imports `src/ui/app.js`; Node runs `tests/` and `scripts/`. Both use the same modules in `src/`.
