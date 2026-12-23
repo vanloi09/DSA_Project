@@ -20,7 +20,7 @@ Plain JavaScript ES modules, no external DSA libraries, no build step, no depend
 ## Source code structure
 
 ```
-DSA-Live-Sales-Analytics/
+DSA_Project/
 ├── index.html                 GUI page (3 views)
 ├── css/style.css              GUI styles
 ├── package.json               npm scripts (test, x1–x6, figures), no dependencies
