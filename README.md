@@ -55,8 +55,8 @@ One query from click to answer: `controls.js` reads the form and `validate.js` c
 Requirements: **Node.js 22** (the experiments were run on v22; Node 18+ runs the tests) and a modern browser. There is nothing to install: no `npm install` step.
 
 ```bash
-git clone https://github.com/vanloi09/DSA-Live-Sales-Analytics.git
-cd DSA-Live-Sales-Analytics
+git clone https://github.com/vanloi09/DSA_Project
+cd DSA_Project
 npm test            # 98 unit tests, about 7 s
 ```
 
